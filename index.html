@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Usuários</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="title">API DE USUÁRIOS</h1>
+        </header>
+
+        <!-- Seção de busca de usuários -->
+        <div class="input">
+            <input type="text" id="inputUsuario" placeholder="Digite o nome do usuário" />
+            <button id="botaoBuscar">Buscar</button>
+        </div>
+
+        <!-- Formulário para cadastro de usuários -->
+        <form id="formCadastro" class="formCadastroUsuario">
+            <div id="mensagemErro"></div>
+            <input type="text" id="inputNovoUsuario" placeholder="Novo usuário" required />
+            <input type="text" id="inputCidadeNovoUsuario" placeholder="Digite a Cidade" required />
+            <button type="submit" id="cadastrarUsuario">Cadastrar</button>
+        </form>
+
+        <!-- Container para mostrar os resultados (cards) -->
+        <div id="cardsContainer"></div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
